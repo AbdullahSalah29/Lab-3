@@ -1,0 +1,20 @@
+[
+  {
+    "username": "abdo",
+    "password": "123",
+    "firstname": "abdullah",
+    "loggedIn": false
+  },
+  {
+    "username": "abdo2",
+    "password": "123",
+    "firstname": "abdullah",
+    "loggedIn": true
+  },
+  {
+    "username": "abdo23",
+    "password": "123",
+    "firstname": "abdullah",
+    "loggedIn": true
+  }
+]
